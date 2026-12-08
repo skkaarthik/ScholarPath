@@ -1,8 +1,9 @@
 {
   "last_success_at": null,
   "latest_attempt": {
-    "at": "2026-11-21T10:09:25+00:00",
+    "at": "2026-12-08T13:39:26+00:00",
     "problems": [
+      "Page could not be read: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/ (https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/: missing or empty sections ['overview'] (page layout changed?))",
       "Page could not be read: https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india (https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india: disallowed by robots.txt)",
       "British Council Study UK - GREAT Scholarships: no records collected"
     ],
@@ -10,11 +11,11 @@
   },
   "sources": {
     "cscuk": {
-      "accepted": 3,
-      "failed": 0,
+      "accepted": 2,
+      "failed": 1,
       "last_success_at": null,
       "rejected": 0,
-      "status": "ok"
+      "status": "failed"
     },
     "great_india": {
       "accepted": 0,
